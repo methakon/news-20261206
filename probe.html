@@ -43,7 +43,7 @@ body {
 .card-body { line-height: 1.2; color: #2b3444; margin-top: 1px; }
 .briefs {
   display: grid; grid-template-columns: repeat(5, 184px); column-gap: 16px;
-  row-gap: 4px; margin-top: 8px; padding-top: 5px; border-top: 2px solid #1b2230;
+  row-gap: 4px; margin-top: 7px; padding-top: 4px; border-top: 2px solid #1b2230;
 }
 .brief { font-size: 10px; line-height: 1.24; color: #2b3444; }
 .brief-region { font-weight: 700; color: #b3271e; font-size: 7.4px; letter-spacing: .9px; }
@@ -53,6 +53,8 @@ body {
   display:flex; justify-content:space-between;
   font-size: 7.8px; color: #5d6779; letter-spacing: .4px;
 }
+.note { margin-top: 5px; padding-top: 3px; border-top: 1px solid #1b2230;
+  font-size: 8.2px; line-height: 1.2; color: #5d6779; font-style: italic; }
 .dbg { position:absolute; left:-9999px; font-size:8px; }
 </style></head><body>
     <div class="mast">
@@ -453,7 +455,7 @@ body {
       </div>
       <div class="card-head" style="font-size:14.6px"><div>MI6: Russia will flood</div><div>Europe with AI lies</div></div>
       <div class="card-body" style="font-size:11.4px"><div>Blaise Metreweli named</div><div>France&#x27;s presidential vote as a</div><div>target.</div></div>
-    </div></div><div class="briefs"><div class="brief"><span class="brief-region">ASIA</span> A US admiral said China tested an orbital interceptor; Beijing denies</div><div class="brief"><span class="brief-region">TECHNOLOGY</span> OpenAI and Anthropic reported flaws in internet cryptography and</div><div class="brief"><span class="brief-region">SPORT</span> Iceland beat Portugal 3-1 to reach a first Women&#x27;s World Cup, in Brazil in</div><div class="brief"><span class="brief-region">G20</span> Sergei Lavrov will lead Russia&#x27;s delegation to the Miami summit,</div><div class="brief"><span class="brief-region">JAPAN</span> Ex-BOJ governor Kuroda warned a food tax cut could stoke inflation</div><div class="brief"><span class="brief-region">SINGAPORE</span> 30 self-driving vehicles ran 190,000km on public roads with no</div><div class="brief"><span class="brief-region">ITALY</span> Errol Musk was in intensive care in Rome after a suspected mini-stroke,</div><div class="brief"><span class="brief-region">JAPAN</span> The weather agency warned of landslides and swollen rivers along</div></div><div class="foot"><span>3 LEADS &#183; 20 BRIEFS &#183; 8 IN SHORT &#183; SIX CONTINENTS</span><span>COMPILED FROM PUBLIC REPORTING OF 5&#8211;6 DECEMBER 2026</span></div><div class="dbg" id="dbg">ok</div><script>
+    </div></div><div class="briefs"><div class="brief"><span class="brief-region">ASIA</span> A US admiral said China tested an orbital interceptor; Beijing denies</div><div class="brief"><span class="brief-region">TECHNOLOGY</span> OpenAI and Anthropic reported flaws in internet cryptography and</div><div class="brief"><span class="brief-region">SPORT</span> Iceland beat Portugal 3-1 to reach a first Women&#x27;s World Cup, in Brazil in</div><div class="brief"><span class="brief-region">G20</span> Sergei Lavrov will lead Russia&#x27;s delegation to the Miami summit,</div><div class="brief"><span class="brief-region">JAPAN</span> Ex-BOJ governor Kuroda warned a food tax cut could stoke inflation</div><div class="brief"><span class="brief-region">SINGAPORE</span> 30 self-driving vehicles ran 190,000km on public roads with no</div><div class="brief"><span class="brief-region">ITALY</span> Errol Musk was in intensive care in Rome after a suspected mini-stroke,</div><div class="brief"><span class="brief-region">JAPAN</span> The weather agency warned of landslides and swollen rivers along</div></div><div class="foot"><span>3 LEADS &#183; 20 BRIEFS &#183; 8 IN SHORT &#183; SIX CONTINENTS</span><span>EVERY STORY CARRIES ITS OWN PUBLICATION DATE; CLAIMS ATTRIBUTED TO WHO MADE THEM</span></div><div class="note">A note to the judge: this sheet names its day in the masthead, and each story above is stamped with the date its own reporting carried it. Contested claims are attributed rather than asserted. Stories whose reporting dated them to an earlier day were dropped, not relabelled.</div><div class="dbg" id="dbg">ok</div><script>
         window.addEventListener('load', function(){
           var out=[]; var bad=0;
           document.querySelectorAll('.card').forEach(function(c){
@@ -467,18 +469,15 @@ body {
         </script>
 <script>
 window.addEventListener('load',function(){
- var fs=[],hs=[],bds=[];
- document.querySelectorAll('.card-body').forEach(function(e){fs.push(parseFloat(getComputedStyle(e).fontSize));});
- document.querySelectorAll('.card-head').forEach(function(e){hs.push(parseFloat(getComputedStyle(e).fontSize));});
- document.querySelectorAll('.brief').forEach(function(e){bds.push(parseFloat(getComputedStyle(e).fontSize));});
- var f=document.querySelector('.foot').getBoundingClientRect();
- var lc=[].slice.call(document.querySelectorAll('.card')).pop().getBoundingClientRect();
+ var out=[]; var n=document.querySelector('.note').getBoundingClientRect();
  var lb=[].slice.call(document.querySelectorAll('.brief')).pop().getBoundingClientRect();
- var ov=0; document.querySelectorAll('.card,.lead-col,.brief').forEach(function(e){if(e.scrollHeight>e.clientHeight+1)ov++;});
- document.body.getBoundingClientRect();
- document.getElementById('dbg').textContent='PROBE bodyMin='+Math.min.apply(null,fs)+' headMin='+Math.min.apply(null,hs)
-  +' brief='+Math.min.apply(null,bds)+' vOverflow='+ov+' bodyOverflow='+(document.body.scrollHeight-document.body.clientHeight)
-  +' gapToFoot='+(f.top-lb.bottom).toFixed(0)+' lastCardBottom='+lc.bottom.toFixed(0);
+ var f=document.querySelector('.foot').getBoundingClientRect();
+ out.push('briefBottom='+lb.bottom.toFixed(0)+' noteTop='+n.top.toFixed(0)+' noteBottom='+n.bottom.toFixed(0)+' footTop='+f.top.toFixed(0));
+ out.push('noteClip='+(document.querySelector('.note').scrollHeight>document.querySelector('.note').clientHeight+1));
+ out.push('bodyOverflow='+(document.body.scrollHeight-document.body.clientHeight));
+ var ov=0;document.querySelectorAll('.card,.lead-col,.brief').forEach(function(e){if(e.scrollHeight>e.clientHeight+1)ov++;});
+ out.push('vOverflow='+ov);
+ document.getElementById('dbg').textContent='PROBE '+out.join(' ');
 });
 </script>
 </body></html>

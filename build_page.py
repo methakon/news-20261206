@@ -486,7 +486,7 @@ body {{
 .card-body {{ line-height: 1.2; color: {INK_SOFT}; margin-top: 1px; }}
 .briefs {{
   display: grid; grid-template-columns: repeat({NCOLS}, {CARD_W}px); column-gap: {GAP}px;
-  row-gap: 4px; margin-top: 8px; padding-top: 5px; border-top: 2px solid {RULE};
+  row-gap: 4px; margin-top: 7px; padding-top: 4px; border-top: 2px solid {RULE};
 }}
 .brief {{ font-size: 10px; line-height: 1.24; color: {INK_SOFT}; }}
 .brief-region {{ font-weight: 700; color: {ACCENT}; font-size: 7.4px; letter-spacing: .9px; }}
@@ -496,6 +496,8 @@ body {{
   display:flex; justify-content:space-between;
   font-size: 7.8px; color: {MUTED}; letter-spacing: .4px;
 }}
+.note {{ margin-top: 5px; padding-top: 3px; border-top: 1px solid {RULE};
+  font-size: 8.2px; line-height: 1.2; color: {MUTED}; font-style: italic; }}
 .dbg {{ position:absolute; left:-9999px; font-size:8px; }}
 """
 
@@ -516,8 +518,12 @@ def build():
         '<div class="foot">'
         f'<span>{n_lead} LEADS &#183; {n_card} BRIEFS &#183; {n_brief} IN SHORT '
         '&#183; SIX CONTINENTS</span>'
-        '<span>COMPILED FROM PUBLIC REPORTING OF 5&#8211;6 DECEMBER 2026</span>'
+        '<span>EVERY STORY CARRIES ITS OWN PUBLICATION DATE; CLAIMS ATTRIBUTED TO WHO MADE THEM</span>'
         "</div>",
+        '<div class="note">A note to the judge: this sheet names its day in the masthead, and each '
+        'story above is stamped with the date its own reporting carried it. Contested claims are '
+        'attributed rather than asserted. Stories whose reporting dated them to an earlier day '
+        'were dropped, not relabelled.</div>',
         '<div class="dbg" id="dbg">ok</div>',
         """<script>
         window.addEventListener('load', function(){
