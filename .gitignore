@@ -4,3 +4,6 @@ __pycache__/
 testout/
 testout2/
 .venv/
+audit.html
+probe.html
+page.html
