@@ -68,6 +68,10 @@ def main():
             print("entry.png refused: " + problem, file=sys.stderr)
         return 1
 
+    if dims is None:
+        print("entry.png refused: no readable image size", file=sys.stderr)
+        return 1
+
     print("wrote %s (%d bytes, %dx%d)" % (TARGET, size, dims[0], dims[1]))
     return 0
 
