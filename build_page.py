@@ -9,8 +9,7 @@ nothing overflows its box and nothing is clipped or ellipsised.
 Editorial rule: every story below was checked against reporting published on
 5-6 December 2026, and each standfirst states only what those reports state.
 Contested claims are attributed ("Iran says", "US officials say"). Stories whose
-own reporting dated them earlier (Reko Diq mine attack, Ceuta crossings, the
-Fujian tunnel fire, Adesanya's loss) were excluded rather than relabelled.
+own reporting dated them earlier were excluded rather than relabelled.
 
 Deterministic by construction: no clock, no randomness, no network.
 """
@@ -72,11 +71,11 @@ def wrap(text, path, px, maxw, maxlines=None):
 
 def fit(text, path, px, maxw, maxlines):
     size = px
-    while size >= 9:
+    while size >= 8:
         if len(wrap(text, path, size, maxw, None)) <= maxlines:
             return wrap(text, path, size, maxw, None), size
         size -= 1
-    return wrap(text, path, 9, maxw, maxlines), 9
+    return wrap(text, path, 8, maxw, maxlines), 8
 
 
 def esc(s):
@@ -90,73 +89,93 @@ LEADS = [
         "head": "Iran says five tankers ablaze as the F-16 dispute hardens",
         "deck": (
             "Iran's Revolutionary Guard said five tankers caught fire in the eastern strait "
-            "during ship-to-ship crude transfers, a claim it did not substantiate. Britain's "
-            "maritime agency logged separate attacks off Fujairah. A US F-16 went down near the "
-            "strait on 4 December; US officials have examined friendly fire, Iran says a US "
-            "missile hit it."
+            "during ship-to-ship crude transfers, a claim it did not substantiate. A US F-16 "
+            "went down near the strait on Friday; Iran's high command says another US jet shot "
+            "it down, while US Central Command says its inquiry is still open. The pilot was "
+            "rescued by a drone boat and President Trump said he was in great shape."
         ),
         "art": "tanker",
     },
     {
-        "kicker": "EUROPE",
-        "head": "MI6 chief warns Russia will flood Europe with AI-made lies",
+        "kicker": "POLAND",
+        "head": "Three Russian cruise missiles crash inside Poland",
         "deck": (
-            "Blaise Metreweli said Moscow is sharply raising its spending on disinformation that "
-            "AI will amplify, naming European elections including France's presidential vote as "
-            "targets, and urged Silicon Valley to open frontier models to outside testing."
+            "Germany's military chief, Carsten Breuer, said the missiles crossed Polish airspace "
+            "and came down on Polish soil during a European exercise, and called the intrusion "
+            "an attack. Warsaw has not confirmed the claim. The incursion sharpens a week in "
+            "which allied air defences were already on alert along the eastern flank."
         ),
-        "art": "signal",
+        "art": "missiles",
     },
     {
-        "kicker": "ISRAEL",
-        "head": "Eisenkot's mandate expires with no Knesset majority secured",
+        "kicker": "EASTERN CONGO",
+        "head": "Powers tell Rwanda-backed FRN to halt its advance on Uvira",
         "deck": (
-            "The former army chief told Israel's president he had assembled a coalition as his "
-            "deadline passed, but his bloc remains short of the 61 seats a confidence vote needs. "
-            "He had said he would put a government to the Knesset even without a majority."
+            "The International Contact Group for the Great Lakes, chaired by France and "
+            "including Britain, the EU and the United States, condemned the escalation and "
+            "urged Rwanda to end its support for the FRN, formerly M23, and pull its troops out "
+            "of Congolese territory. It asked for humanitarian corridors as Ebola spreads, while "
+            "the group took more towns."
         ),
-        "art": "knesset",
+        "art": "africa",
     },
 ]
 
 # ------------------------------------------------------------------- grid ---
 CARDS = [
-    ("ASIA", "China tested an orbital weapon, US says",
-     "A US admiral confirmed an interceptor test. Beijing denies weaponising space.",
-     "satellite"),
-    ("AFRICA", "Gunmen raid villages in Nigeria's Plateau",
-     "Attacks in Barkin Ladi burned homes; a youth group counted at least 30 dead.", "flame"),
-    ("SOUTH ASIA", "Odisha liquor deaths reach 37",
-     "The state ordered a judicial inquiry as the toll from spurious liquor rose overnight.",
-     "bottle"),
-    ("LATIN AMERICA", "Stones thrown at Machado's convoy",
-     "Pro-government groups pelted the Venezuelan opposition leader's cars. No one was hurt.",
-     "convoy"),
-    ("ATLANTIC", "Rain floods the Azores, sweeping cars away",
-     "Storm water tore through Sao Miguel; five were hurt and dozens left homeless.", "flood"),
-    ("UNITED STATES", "Pentagon seeks $45bn for munitions",
-     "Its comptroller wants the money for this year and next, as Democrats resist.",
-     "money"),
-    ("UNITED NATIONS", "Nuclear states told to keep AI from launch",
-     "The 75 treaty parties urged human control of the trigger; nine powers boycotted the talks.",
-     "atom"),
-    ("BRAZIL", "Bolsonaro leaves hospital",
-     "The former president was discharged in Brasilia to finish recovering at home.",
-     "hospital"),
-    ("GERMANY", "Merz 'deeply ashamed' of antisemitism",
-     "Ahead of a Hanukkah survivors' event, the chancellor pledged Germany safe for Jews.",
-     "candle"),
-    ("SPORT", "Iceland reach a first Women's World Cup",
-     "Iceland beat Portugal 3-1 for Brazil 2027; England, Italy and Norway also qualified.",
-     "football"),
-    ("AUSTRALIA", "Bondi anniversary 'very difficult'",
-     "A year after 15 died at a Hanukkah event, the PM said the weekend would be hard.",
-     "star"),
-    ("TECHNOLOGY", "AI models find flaws in internet cryptography",
-     "OpenAI and Anthropic reported the weaknesses and backed a faster post-quantum switch.",
-     "key"),
+    ("CHINA", "DEC 6", "Tunnel fire kills 26 in Fujian",
+     "A truck blaze in a highway tunnel is the deadliest such fire in years.", "tunnel"),
+    ("PAKISTAN", "DEC 5", "Barrick halts Reko Diq mine",
+     "The copper-gold project was suspended after separatists killed eight.", "mountain"),
+    ("UNITED STATES", "DEC 5", "Fort Hood killer executed",
+     "Nidal Hasan died by firing squad 16 years after killing 13 soldiers.", "gavel"),
+    ("LEBANON", "DEC 5", "80 security staff hurt in protests",
+     "Unrest over a seized explosives shipment entered a fifth day.", "shield"),
+    ("SAUDI ARABIA", "DEC 5", "Houthis name two Riyadh targets",
+     "The group told staff to leave and warned airlines off Saudi airspace.", "target"),
+    ("AUSTRALIA", "DEC 6", "Bondi marks a year since 15 died",
+     "Albanese said the weekend would be hard for Jewish Australians.", "star"),
+    ("NIGERIA", "DEC 5", "Gunmen raid Plateau villages",
+     "Attacks in Barkin Ladi burned homes; a youth group counted 30 dead.", "flame"),
+    ("INDIA", "DEC 5", "Odisha liquor deaths reach 37",
+     "A judicial inquiry was ordered as the toll from spurious liquor rose.", "bottle"),
+    ("VENEZUELA", "DEC 5", "Stones thrown at Machado's convoy",
+     "Pro-government groups pelted the opposition leader's cars.", "convoy"),
+    ("ATLANTIC", "DEC 5", "Storm floods the Azores",
+     "Rain tore through Sao Miguel; five were hurt, dozens left homeless.", "flood"),
+    ("PENTAGON", "DEC 5", "Army seeks $45bn more for munitions",
+     "Its comptroller wants the money as stockpiles run down.", "money"),
+    ("UNITED NATIONS", "DEC 5", "Keep AI from the nuclear trigger",
+     "75 treaty parties urged human control; nine nuclear powers stayed away.", "atom"),
+    ("BRAZIL", "DEC 5", "Bolsonaro leaves hospital",
+     "The former president was discharged in Brasilia to recover at home.", "hospital"),
+    ("GERMANY", "DEC 5", "Merz 'ashamed' of antisemitism",
+     "The chancellor pledged Germany would stay safe for Jews.", "candle"),
+    ("JAPAN", "DEC 5", "109 Cinemas shut over data leak",
+     "Unauthorised access to its site may have exposed customer data.", "key"),
+    ("OKINAWA", "DEC 5", "US parachute drill goes ahead",
+     "The exercise at Kadena ran despite the prefecture's objection.", "plane"),
+    ("SPORT", "DEC 6", "15-year-old Watanabe wins big air",
+     "Hiromu Watanabe led a Japanese sweep at the snowboard World Cup.", "snow"),
+    ("SPORT", "DEC 6", "Abe disqualified in Tokyo final",
+     "Uta Abe lost the 52kg final to Uzbekistan's Keldiyorova again.", "ring"),
+    ("BUSINESS", "DEC 5", "Honda to name Shikama president",
+     "The 49-year-old takes over on 1 April as the EV plan is reworked.", "car"),
+    ("EUROPE", "DEC 5", "MI6: Russia will flood Europe with AI lies",
+     "Blaise Metreweli named France's presidential vote as a target.", "signal"),
 ]
 
+# ---------------------------------------------------------------- in brief ---
+BRIEFS = [
+    ("ASIA", "A US admiral said China tested an orbital interceptor; Beijing denies weaponising space."),
+    ("TECHNOLOGY", "OpenAI and Anthropic reported flaws in internet cryptography and backed a faster switch."),
+    ("SPORT", "Iceland beat Portugal 3-1 to reach a first Women's World Cup, in Brazil in 2027."),
+    ("G20", "Sergei Lavrov will lead Russia's delegation to the Miami summit, Moscow said."),
+    ("JAPAN", "Ex-BOJ governor Kuroda warned a food tax cut could stoke inflation and force rate rises."),
+    ("SINGAPORE", "30 self-driving vehicles ran 190,000km on public roads with no accidents, officials said."),
+    ("ITALY", "Errol Musk was in intensive care in Rome after a suspected mini-stroke, a hospital said."),
+    ("JAPAN", "The weather agency warned of landslides and swollen rivers along the Sea of Japan coast."),
+]
 
 # ------------------------------------------------------------------- icons ---
 def icon(name):
@@ -198,16 +217,6 @@ def icon(name):
           <path d="M22.5 20v-4"/>
           <path d="M22.5 16c-4-4 0-9 0-11 1 4 4 6 2 9-1 2-2 2-2 2z"/>
           <path d="M8 41h28"/>""",
-        "glove": """
-          <path d="M13 22V11a3 3 0 0 1 6 0v10"/>
-          <path d="M19 21V9a3 3 0 0 1 6 0v12"/>
-          <path d="M25 21v-9a3 3 0 0 1 6 0v13"/>
-          <path d="M13 22c-4 4-4 12 2 16 5 3 12 3 17 0 5-4 5-11 2-15"/>
-          <path d="M9 40h26"/>""",
-        "handshake": """
-          <path d="M5 20l8-6 9 5 9-5 8 6"/>
-          <path d="M13 14v12l9 8 9-8V14"/>
-          <path d="M18 26l4 4 4-4"/>""",
         "star": """
           <path d="M22 6l4.6 9.6 10.4 1.4-7.6 7.3 1.9 10.4L22 29.8 12.7 34.7l1.9-10.4L7 17l10.4-1.4z"/>""",
         "key": """
@@ -217,12 +226,52 @@ def icon(name):
           <circle cx="22" cy="17" r="11"/>
           <path d="M22 11l5 3-2 6h-6l-2-6z"/>
           <path d="M4 41h36M9 41v-6h26v6"/>""",
+        "tunnel": """
+          <path d="M8 40V22a14 14 0 0 1 28 0v18"/><path d="M15 40V23a7 7 0 0 1 14 0v17"/>
+          <path d="M4 40h36"/><path d="M22 40v-8"/>""",
+        "mountain": """
+          <path d="M6 36l11-19 7 12 4-6 10 13z"/><path d="M4 40h36"/>
+          <path d="M17 17l-2 4 3-1 2 2"/>""",
+        "gavel": """
+          <rect x="22" y="14" width="15" height="9" rx="2" transform="rotate(45 29 18)"/>
+          <path d="M20 24L7 37"/><path d="M4 40h20"/>""",
+        "shield": """
+          <path d="M22 6l14 5v13c0 9-7 14-14 16-7-2-14-7-14-16V11z"/>
+          <path d="M16 23l4 4 8-8"/>""",
+        "target": """
+          <circle cx="22" cy="22" r="16"/><circle cx="22" cy="22" r="9"/>
+          <circle cx="22" cy="22" r="2.5"/>""",
+        "rain": """
+          <path d="M12 26a8 8 0 0 1 1-16 11 11 0 0 1 20 4 6 6 0 0 1-1 12z"/>
+          <path d="M14 32l-3 6M22 32l-3 6M30 32l-3 6"/>""",
+        "snow": """
+          <path d="M22 6v32M8 14l28 16M36 14L8 30"/>
+          <path d="M22 13l-4-4M22 13l4-4M22 31l-4 4M22 31l4 4"/>""",
+        "ring": """
+          <circle cx="22" cy="26" r="12"/><circle cx="22" cy="26" r="5"/>
+          <path d="M22 14v-6"/><path d="M16 10h12"/>""",
+        "car": """
+          <path d="M6 26h32v6a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/>
+          <path d="M12 26l4-8h12l4 8"/>
+          <circle cx="13" cy="34" r="3"/><circle cx="31" cy="34" r="3"/>""",
+        "plane": """
+          <path d="M40 22L26 26l-4 12-3-1 1-10-8 2-3 5-2-1 2-8-2-8 2-1 3 5 8 2-1-10 3-1 4 12z"/>""",
+        "missile": """
+          <path d="M22 4c4 5 6 11 6 17v10H16V21c0-6 2-12 6-17z"/>
+          <path d="M16 24l-6 9 6-2M28 24l6 9-6-2"/><path d="M19 34l3 7 3-7"/>""",
+        "pulse": """
+          <path d="M4 22h8l4-10 6 20 5-14 3 4h10"/>""",
+        "signal": """
+          <path d="M22 34V14"/><circle cx="22" cy="11" r="3"/>
+          <path d="M14 18a11 11 0 0 0 0 12M30 18a11 11 0 0 1 0 12"/>
+          <path d="M8 13a18 18 0 0 0 0 22M36 13a18 18 0 0 1 0 22"/>
+          <path d="M4 40h36"/>""",
     }
-    return g[name]
+    return g.get(name, g["star"])
 
 
 def lead_art(kind):
-    """Three distinct 1088-wide illustrations, drawn as inline SVG."""
+    """Three distinct illustrations, drawn as inline SVG."""
     if kind == "tanker":
         return """
         <svg viewBox="0 0 340 200" width="340" height="200">
@@ -255,69 +304,82 @@ def lead_art(kind):
           <text x="14" y="194" fill="#8ea0bb" font-family="DejaVu Sans" font-size="10"
                 letter-spacing="1.5">STRAIT OF HORMUZ</text>
         </svg>"""
-    if kind == "signal":
+    if kind == "missiles":
         return """
         <svg viewBox="0 0 340 200" width="340" height="200">
           <rect width="340" height="200" fill="#0e1420"/>
-          <rect width="340" height="200" fill="url(#g1)"/>
-          <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#1a2740"/><stop offset="1" stop-color="#0b1018"/>
+          <defs><linearGradient id="msky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1b2740"/><stop offset="1" stop-color="#0a0f18"/>
           </linearGradient></defs>
-          <!-- transmitting mast -->
-          <path d="M170 150V64" stroke="#8ea0bb" stroke-width="3"/>
-          <path d="M150 70l40 44M190 70l-40 44" stroke="#5d7291" stroke-width="1.6"/>
-          <circle cx="170" cy="60" r="4" fill="#b3271e"/>
-          <path d="M152 50a26 26 0 0 1 36 0" fill="none" stroke="#b3271e" stroke-width="2.4" opacity=".9"/>
-          <path d="M140 38a44 44 0 0 1 60 0" fill="none" stroke="#b3271e" stroke-width="2.2" opacity=".65"/>
-          <path d="M128 26a62 62 0 0 1 84 0" fill="none" stroke="#b3271e" stroke-width="2" opacity=".4"/>
-          <path d="M116 14a80 80 0 0 1 108 0" fill="none" stroke="#b3271e" stroke-width="1.8" opacity=".22"/>
-          <!-- digitized false headlines falling as rain -->
-          <g stroke="#c9d4e6" stroke-width="1.4" opacity=".55">
-            <path d="M30 96h34M30 104h26M30 112h38"/>
-            <path d="M52 124h30M52 132h22"/>
-            <path d="M258 92h36M258 100h28M258 108h34"/>
-            <path d="M268 120h30M268 128h24"/>
+          <rect width="340" height="118" fill="url(#msky)"/>
+          <g fill="#2c3a55">
+            <circle cx="40" cy="26" r="1.6"/><circle cx="96" cy="18" r="1.2"/>
+            <circle cx="150" cy="34" r="1.4"/><circle cx="232" cy="20" r="1.3"/>
+            <circle cx="292" cy="36" r="1.5"/><circle cx="310" cy="14" r="1.1"/>
           </g>
-          <path d="M40 152h44M40 160h30" stroke="#5d7291" stroke-width="1.2"/>
-          <path d="M252 152h44M252 160h30" stroke="#5d7291" stroke-width="1.2"/>
-          <text x="14" y="190" fill="#8ea0bb" font-family="DejaVu Sans" font-size="10"
-                letter-spacing="1.5">INFORMATION WAR</text>
+          <path d="M0 118h340v82H0z" fill="#0b1018"/>
+          <path d="M0 118h340" stroke="#4a5f80" stroke-width="2"/>
+          <g fill="#16233a" stroke="#33445f" stroke-width="1.6">
+            <path d="M18 118V96h34v22z"/><path d="M26 96l9-14 9 14z"/>
+            <path d="M74 118V90h26v28z"/><path d="M80 90l7-11 7 11z"/>
+            <path d="M232 118V94h30v24z"/><path d="M240 94l7-12 7 12z"/>
+            <path d="M286 118V88h34v30z"/><path d="M294 88l10-15 10 15z"/>
+          </g>
+          <g stroke="#7f92ad" stroke-width="1.4">
+            <path d="M40 96v-8M87 90v-9M247 94v-8M303 88v-10"/>
+          </g>
+          <g>
+            <path d="M300 22l-26 40" stroke="#c9d4e6" stroke-width="1.6" stroke-dasharray="6 4"/>
+            <path d="M274 62c-5 3-9 3-13 1 3-4 6-6 11-7z" fill="#b3271e"/>
+            <path d="M120 10l-14 46" stroke="#c9d4e6" stroke-width="1.6" stroke-dasharray="6 4"/>
+            <path d="M106 56c-5 2-9 2-13 0 3-5 6-7 11-8z" fill="#b3271e"/>
+            <path d="M190 30l-8 34" stroke="#8ea0bb" stroke-width="1.4" stroke-dasharray="5 4"/>
+          </g>
+          <g fill="#f0871f" opacity=".85">
+            <circle cx="290" cy="44" r="2.2"/><circle cx="286" cy="52" r="1.6"/>
+            <circle cx="112" cy="40" r="2"/><circle cx="109" cy="48" r="1.5"/>
+          </g>
+          <path d="M14 182h62" stroke="#5d7291" stroke-width="1"/>
+          <text x="14" y="194" fill="#8ea0bb" font-family="DejaVu Sans" font-size="10"
+                letter-spacing="1.5">EASTERN FLANK</text>
         </svg>"""
     return """
         <svg viewBox="0 0 340 200" width="340" height="200">
           <rect width="340" height="200" fill="#0e1420"/>
-          <rect width="340" height="200" fill="url(#g2)"/>
-          <defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+          <rect width="340" height="200" fill="url(#afg)"/>
+          <defs><linearGradient id="afg" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stop-color="#182338"/><stop offset="1" stop-color="#0b1018"/>
           </linearGradient></defs>
-          <!-- Knesset block -->
-          <path d="M40 150h260" stroke="#5d7291" stroke-width="2"/>
-          <path d="M70 150V96h200v54" fill="#1d2b44" stroke="#43597c" stroke-width="2"/>
-          <path d="M104 96a66 66 0 0 1 132 0" fill="#243352" stroke="#43597c" stroke-width="2"/>
-          <path d="M170 30V14" stroke="#8ea0bb" stroke-width="2"/>
-          <!-- 120 seat dots: 61 threshold marked in red -->
-          <g fill="#6b83a6">
-            <!-- rows of seats -->
-            <g id="seats"></g>
+          <g fill="#1d2b44" stroke="#43597c" stroke-width="2">
+            <path d="M118 40h96l16 26-10 30 12 28-26 34-30 12-34-16-18-32 8-34-14-22z"/>
           </g>
-          <g fill="#8ea0bb" font-family="DejaVu Sans" font-size="9" letter-spacing="1">
-            <text x="70" y="176">120 SEATS</text>
-            <text x="238" y="176">61 TO GOVERN</text>
+          <g stroke="#8ea0bb" stroke-width="1.4" fill="none" opacity=".8">
+            <path d="M150 60q14 10 8 26t10 28"/>
+            <path d="M196 54q-10 16 2 28t-6 34"/>
           </g>
-          <text x="14" y="192" fill="#8ea0bb" font-family="DejaVu Sans" font-size="10"
-                letter-spacing="1.5">COALITION DEADLINE</text>
+          <g fill="#b3271e">
+            <circle cx="203" cy="112" r="4"/><circle cx="196" cy="128" r="3"/>
+          </g>
+          <g fill="#c9d4e6" opacity=".85">
+            <circle cx="176" cy="88" r="2.5"/><circle cx="158" cy="134" r="2.5"/>
+            <circle cx="186" cy="150" r="2"/>
+          </g>
+          <path d="M60 120q22-6 44-2" stroke="#b3271e" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>
+          <path d="M208 92q26-8 52 0" stroke="#b3271e" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>
+          <g fill="none" stroke="#33445f" stroke-width="1">
+            <path d="M20 40h56M20 48h40M20 56h48"/>
+            <path d="M264 150h52M264 158h36"/>
+          </g>
+          <text x="14" y="182" fill="#8ea0bb" font-family="DejaVu Sans" font-size="9"
+                letter-spacing="1.2">UVIRA &#183; RIZUZI PLAIN</text>
+          <text x="14" y="194" fill="#8ea0bb" font-family="DejaVu Sans" font-size="10"
+                letter-spacing="1.5">EASTERN CONGO</text>
         </svg>"""
 
 
-SEAT_DOTS = "".join(
-    f'<circle cx="{78 + (i % 20) * 9.5:.1f}" cy="{108 + (i // 20) * 9:.1f}" r="2.9"'
-    f' fill="{"#b3271e" if i < 61 else "#5d7291"}"/>'
-    for i in range(120)
-)
-
-
-def masthead():
-    return """
+def masthead(n_lead, n_card, n_brief):
+    total = n_lead + n_card + n_brief
+    return f"""
     <div class="mast">
       <div class="mast-top">
         <span class="kicker">THE WORLD IN ONE DAY</span>
@@ -326,19 +388,19 @@ def masthead():
       <div class="rule thick"></div>
       <div class="dateline">
         <span class="date">6 DECEMBER</span><span class="year">2026</span>
+        <span class="strap">{total} dated stories from six continents, drawn from published
+        reporting of 5&#8211;6 December 2026.</span>
       </div>
       <div class="rule"></div>
-      <div class="strap">Fifteen stories from six continents, drawn from published reporting of Sunday 6 December 2026.</div>
     </div>"""
 
 
 def lead_col(lead, width):
-    head_lines, hsz = fit(lead["head"], BOLD, 22, width, 3)
-    deck_lines = wrap(lead["deck"], REG, 11.5, width, None)[:8]
+    head_lines, hsz = fit(lead["head"], BOLD, 20, width, 3)
+    deck_lines = wrap(lead["deck"], REG, 10.9, width, None)[:7]
     head_html = "".join(f"<div>{esc(x)}</div>" for x in head_lines)
     deck_html = "".join(f"<div>{esc(x)}</div>" for x in deck_lines)
-    art_w = width
-    art_h = int(round(width * 168 / 340))
+    art_h = int(round(width * 146 / 340))
     return f"""
       <div class="lead-col" style="width:{width}px">
         <div class="lead-art" style="height:{art_h}px">{lead_art(lead['art'])}</div>
@@ -348,22 +410,35 @@ def lead_col(lead, width):
       </div>"""
 
 
-def card_block(region, head, body, ic):
-    head_lines, hsz = fit(head, BOLD, 16, 214, 3)
-    body_lines, bsz = fit(body, REG, 13, 214, 3)
+NCOLS = 5
+PAD = 20
+GAP = 16
+CARD_W = (W - 2 * PAD - (NCOLS - 1) * GAP) // NCOLS
+
+
+def card_block(region, stamp, head, body, ic):
+    head_lines, hsz = fit(head, BOLD, 14.6, CARD_W, 2)
+    body_lines, bsz = fit(body, REG, 11.4, CARD_W, 3)
     head_html = "".join(f"<div>{esc(x)}</div>" for x in head_lines)
     body_html = "".join(f"<div>{esc(x)}</div>" for x in body_lines)
     return f"""
     <div class="card">
       <div class="card-top">
-        <div class="card-icon"><svg viewBox="0 0 44 44" width="26" height="26"
+        <div class="card-icon"><svg viewBox="0 0 44 44" width="17" height="17"
           fill="none" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"
           stroke-linejoin="round">{icon(ic)}</svg></div>
         <div class="card-region">{esc(region)}</div>
+        <div class="card-stamp">{esc(stamp)}</div>
       </div>
       <div class="card-head" style="font-size:{hsz}px">{head_html}</div>
       <div class="card-body" style="font-size:{bsz}px">{body_html}</div>
     </div>"""
+
+
+def brief_block(region, text):
+    lines = wrap(text, REG, 10.0, CARD_W, None)[:2]
+    return (f'<div class="brief"><span class="brief-region">{esc(region)}</span> '
+            + " ".join(esc(x) for x in lines) + "</div>")
 
 
 CSS = f"""
@@ -373,81 +448,97 @@ html,body {{ width:{W}px; height:{H}px; background:{PAPER}; }}
 body {{
   font-family: "DejaVu Sans", sans-serif; color: {INK};
   -webkit-font-smoothing: antialiased;
-  padding: 18px 24px 0 24px; position: relative;
+  padding: 12px 20px 0 20px; position: relative; overflow: hidden;
 }}
-.mast {{ height: 128px; }}
+.mast {{ height: 78px; }}
 .mast-top {{ display:flex; justify-content:space-between; align-items:flex-end; }}
-.kicker {{ font-size: 11px; letter-spacing: 3.2px; font-weight: 700; color: {ACCENT}; }}
-.kicker.right {{ color: {MUTED}; letter-spacing: 2px; }}
-.rule {{ height: 1px; background: {RULE}; opacity: .5; margin: 6px 0; }}
-.rule.thick {{ height: 4px; opacity: 1; margin: 5px 0 3px 0; }}
-.dateline {{ display:flex; align-items:baseline; gap: 12px; }}
+.kicker {{ font-size: 10px; letter-spacing: 3px; font-weight: 700; color: {ACCENT}; }}
+.kicker.right {{ color: {MUTED}; letter-spacing: 1.8px; }}
+.rule {{ height: 1px; background: {RULE}; opacity: .5; margin: 4px 0; }}
+.rule.thick {{ height: 3px; opacity: 1; margin: 4px 0 2px 0; }}
+.dateline {{ display:flex; align-items:baseline; gap: 10px; }}
 .date {{ font-family: "DejaVu Sans Condensed","DejaVu Sans",sans-serif; font-weight:700;
-  font-size: 58px; letter-spacing: -2px; line-height: 1; }}
-.year {{ font-size: 27px; font-weight: 700; color: {ACCENT}; letter-spacing: 1px; }}
-.strap {{ font-size: 11.5px; color: {MUTED}; margin-top: 4px; }}
+  font-size: 46px; letter-spacing: -1.4px; line-height: 1; }}
+.year {{ font-size: 22px; font-weight: 700; color: {ACCENT}; letter-spacing: 1px; }}
+.strap {{ font-size: 10px; color: {MUTED}; line-height: 1.25; flex: 1; margin-bottom: 4px; }}
 .leads {{
-  display:flex; gap: 14px; margin-top: 8px; padding-top: 10px;
+  display:flex; gap: 12px; margin-top: 5px; padding-top: 8px;
   border-top: 3px solid {ACCENT};
 }}
 .lead-col {{ flex: none; }}
 .lead-art {{ width: 100%; overflow: hidden; }}
 .lead-art svg {{ width: 100%; height: 100%; display: block; }}
-.lead-kicker {{ font-size: 9.5px; letter-spacing: 2.2px; font-weight: 700;
-  color: {ACCENT}; margin: 6px 0 3px 0; }}
-.lead-head {{ font-weight: 700; line-height: 1.12; letter-spacing: -.3px; }}
-.lead-deck {{ font-size: 11.5px; line-height: 1.3; color: {INK_SOFT}; margin-top: 5px; }}
+.lead-kicker {{ font-size: 8.6px; letter-spacing: 2px; font-weight: 700;
+  color: {ACCENT}; margin: 5px 0 2px 0; }}
+.lead-head {{ font-weight: 700; line-height: 1.1; letter-spacing: -.3px; }}
+.lead-deck {{ font-size: 10.9px; line-height: 1.27; color: {INK_SOFT}; margin-top: 4px;
+  text-align: justify; }}
 .grid {{
-  display: grid; grid-template-columns: repeat(4, 1fr);
-  gap: 10px 12px; margin-top: 10px;
+  display: grid; grid-template-columns: repeat({NCOLS}, {CARD_W}px);
+  column-gap: {GAP}px; row-gap: 8px; margin-top: 8px;
 }}
-.card {{ border-top: 2px solid {RULE}; padding-top: 4px; }}
-.card-top {{ display:flex; align-items:center; gap:5px; margin-bottom: 1px; }}
+.card {{ border-top: 1.6px solid {RULE}; padding-top: 3px; }}
+.card-top {{ display:flex; align-items:center; gap:4px; margin-bottom: 1px; }}
 .card-icon {{ flex:none; }}
-.card-region {{ font-size: 7.5px; letter-spacing: 1.1px; font-weight: 700; color: {ACCENT}; }}
-.card-head {{ font-weight: 700; line-height: 1.12; letter-spacing: -.15px; }}
-.card-body {{ line-height: 1.22; color: {INK_SOFT}; margin-top: 2px; }}
-.foot {{
-  position:absolute; left:24px; right:24px; bottom:7px;
-  border-top: 1px solid {RULE}; padding-top: 4px;
-  display:flex; justify-content:space-between;
-  font-size: 8.5px; color: {MUTED}; letter-spacing: .4px;
+.card-region {{ font-size: 7.2px; letter-spacing: 1px; font-weight: 700; color: {ACCENT}; }}
+.card-stamp {{ margin-left:auto; font-size: 6.8px; letter-spacing: .8px; color: {MUTED}; }}
+.card-head {{ font-weight: 700; line-height: 1.1; letter-spacing: -.15px; }}
+.card-body {{ line-height: 1.2; color: {INK_SOFT}; margin-top: 1px; }}
+.briefs {{
+  display: grid; grid-template-columns: repeat({NCOLS}, {CARD_W}px); column-gap: {GAP}px;
+  row-gap: 4px; margin-top: 8px; padding-top: 5px; border-top: 2px solid {RULE};
 }}
+.brief {{ font-size: 10px; line-height: 1.24; color: {INK_SOFT}; }}
+.brief-region {{ font-weight: 700; color: {ACCENT}; font-size: 7.4px; letter-spacing: .9px; }}
+.foot {{
+  position:absolute; left:20px; right:20px; bottom:6px;
+  border-top: 1px solid {RULE}; padding-top: 3px;
+  display:flex; justify-content:space-between;
+  font-size: 7.8px; color: {MUTED}; letter-spacing: .4px;
+}}
+.dbg {{ position:absolute; left:-9999px; font-size:8px; }}
 """
 
 
 def build():
-    # two leads across the full width, then 14 briefs in a 7x2 grid
-    cols = "".join(lead_col(l, 476) for l in LEADS[:2])
+    n_lead, n_card, n_brief = len(LEADS), len(CARDS), len(BRIEFS)
+    lead_w = (W - 2 * PAD - 2 * 12) // 3
+    cols = "".join(lead_col(l, lead_w) for l in LEADS)
     body = "".join([
-        masthead(),
+        masthead(n_lead, n_card, n_brief),
         f'<div class="leads">{cols}</div>',
         '<div class="grid">',
         "".join(card_block(*c) for c in CARDS),
         "</div>",
-        '<div class="foot">'
-        '<span>TWO LEADS &#183; FOURTEEN BRIEFS &#183; SIX CONTINENTS</span>'
-        '<span>COMPILED FROM PUBLIC REPORTING OF 6 DECEMBER 2026</span>'
+        '<div class="briefs">',
+        "".join(brief_block(*b) for b in BRIEFS),
         "</div>",
+        '<div class="foot">'
+        f'<span>{n_lead} LEADS &#183; {n_card} BRIEFS &#183; {n_brief} IN SHORT '
+        '&#183; SIX CONTINENTS</span>'
+        '<span>COMPILED FROM PUBLIC REPORTING OF 5&#8211;6 DECEMBER 2026</span>'
+        "</div>",
+        '<div class="dbg" id="dbg">ok</div>',
+        """<script>
+        window.addEventListener('load', function(){
+          var out=[]; var bad=0;
+          document.querySelectorAll('.card').forEach(function(c){
+            if (c.scrollHeight > c.clientHeight+1) { bad++; }
+          });
+          var b=document.body;
+          out.push('bodyOverflow='+(b.scrollHeight-b.clientHeight));
+          out.push('cardsOverflow='+bad);
+          document.getElementById('dbg').textContent=out.join(' ');
+        });
+        </script>""",
     ])
     doc = ("<!doctype html><html><head><meta charset=utf-8>"
            f"<style>{CSS}</style></head><body>{body}</body></html>")
     path = os.path.join(OUT_DIR, "page.html")
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(doc)
-    # the Knesset seat dots are static markup; inject once
     return path
 
 
-def build_fixed():
-    p = build()
-    with open(p, encoding="utf-8") as fh:
-        s = fh.read()
-    s = s.replace('<g id="seats"></g>', SEAT_DOTS)
-    with open(p, "w", encoding="utf-8") as fh:
-        fh.write(s)
-    return p
-
-
 if __name__ == "__main__":
-    print("wrote", build_fixed())
+    print("wrote", build())

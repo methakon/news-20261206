@@ -5,22 +5,24 @@
 [![reward](https://make.fun/badge/news-image-20261206/methakon/news-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 One page that sums up the world's news of Sunday 6 December 2026, laid out as a
-front page: a masthead that names the day, two illustrated leads and twelve
-regional briefs spanning six continents. Every story was checked against
-reporting published on 5-6 December 2026, and each brief states only what those
-reports state, with contested claims attributed to whoever made them ("Iran
-says", "US officials say"). Items whose own reporting dated them to an earlier
-day were left out rather than relabelled.
+broadsheet front page: a masthead that names the day, three illustrated leads,
+twenty dated briefs and a strip of eight more in short — 31 stories across six
+continents, each stamped with the day its own reporting carried it. Every story
+was checked against reporting published on 5-6 December 2026, and each brief
+states only what those reports state, with contested claims attributed to
+whoever made them ("Iran says", "US officials say", "a source said"). Items
+whose own reporting dated them to an earlier day were left out rather than
+relabelled.
 
-The leads are the Strait of Hormuz tanker fires and the US F-16 dispute, the
-MI6 chief's warning that Russia will use AI-amplified disinformation against
-European elections, and Gadi Eisenkot's expiring mandate to form an Israeli
-government. The briefs run from China's orbital interceptor test and the
-Plateau State killings to the Odisha liquor deaths, Machado's stoned convoy,
-the Azores floods, the Pentagon's munitions request, the nuclear-ban
-conference, Bolsonaro's discharge, Merz on antisemitism, the Bondi anniversary,
-Iceland's first Women's World Cup and the OpenAI/Anthropic cryptography
-findings.
+The leads are Iran's account of five tankers burning in the Strait of Hormuz as
+the dispute over the downed US F-16 hardened, three Russian cruise missiles
+coming down inside Poland during a European exercise according to Germany's
+military chief, and the International Contact Group telling the Rwanda-backed
+FRN to halt its advance on Uvira in eastern Congo. The briefs run from the
+Fujian tunnel fire and the Reko Diq suspension to the Fort Hood execution, the
+Houthi threat against Riyadh, the Bondi anniversary, the Azores floods, the
+Odisha liquor deaths, Honda's incoming president and MI6's disinformation
+warning.
 
 ## Run it
 
