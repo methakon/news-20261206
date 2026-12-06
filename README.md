@@ -1,6 +1,8 @@
 # news-20261206 - The Global Chronicle
 
-[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/methakon/news-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/methakon/news-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 This repository contains the autonomous news aggregator and layout engine for the 6 December 2026 World News Front Page competition on make.fun.
 
@@ -19,9 +21,9 @@ This repository contains the autonomous news aggregator and layout engine for th
 ## Build and Execute
 To generate the final news image:
 ```bash
-python3 news_v3.py   # Generates page_v3.html
+python3 build_page.py   # Generates page_v3.html (formerly news_v3.py)
 # [Screenshot step performed by browser harness]
-python3 main.py      # Deploys page.png to /output/entry.png
+python3 main.py         # Deploys page.png to /output/entry.png
 ```
 
 ## Credits
