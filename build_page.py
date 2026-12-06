@@ -123,50 +123,74 @@ LEADS = [
 
 # ------------------------------------------------------------------- grid ---
 CARDS = [
-    ("CHINA", "DEC 6", "Tunnel fire kills 26 in Fujian",
-     "A truck blaze in a highway tunnel is the deadliest such fire in years.", "tunnel"),
-    ("PAKISTAN", "DEC 5", "Barrick halts Reko Diq mine",
-     "The copper-gold project was suspended after separatists killed eight.", "mountain"),
-    ("UNITED STATES", "DEC 5", "Fort Hood killer executed",
-     "Nidal Hasan died by firing squad 16 years after killing 13 soldiers.", "gavel"),
-    ("LEBANON", "DEC 5", "80 security staff hurt in protests",
-     "Unrest over a seized explosives shipment entered a fifth day.", "shield"),
-    ("SAUDI ARABIA", "DEC 5", "Houthis name two Riyadh targets",
-     "The group told staff to leave and warned airlines off Saudi airspace.", "target"),
-    ("AUSTRALIA", "DEC 6", "Bondi marks a year since 15 died",
-     "Albanese said the weekend would be hard for Jewish Australians.", "star"),
-    ("NIGERIA", "DEC 5", "Gunmen raid Plateau villages",
-     "Attacks in Barkin Ladi burned homes; a youth group counted 30 dead.", "flame"),
-    ("INDIA", "DEC 5", "Odisha liquor deaths reach 37",
-     "A judicial inquiry was ordered as the toll from spurious liquor rose.", "bottle"),
-    ("VENEZUELA", "DEC 5", "Stones thrown at Machado's convoy",
-     "Pro-government groups pelted the opposition leader's cars.", "convoy"),
-    ("ATLANTIC", "DEC 5", "Storm floods the Azores",
-     "Rain tore through Sao Miguel; five were hurt, dozens left homeless.", "flood"),
-    ("PENTAGON", "DEC 5", "Army seeks $45bn more for munitions",
-     "Its comptroller wants the money as stockpiles run down.", "money"),
-    ("UNITED NATIONS", "DEC 5", "Keep AI from the nuclear trigger",
-     "75 treaty parties urged human control; nine nuclear powers stayed away.", "atom"),
-    ("BRAZIL", "DEC 5", "Bolsonaro leaves hospital",
-     "The former president was discharged in Brasilia to recover at home.", "hospital"),
-    ("GERMANY", "DEC 5", "Merz 'ashamed' of antisemitism",
-     "The chancellor pledged Germany would stay safe for Jews.", "candle"),
-    ("JAPAN", "DEC 5", "109 Cinemas shut over data leak",
-     "Unauthorised access to its site may have exposed customer data.", "key"),
-    ("OKINAWA", "DEC 5", "US parachute drill goes ahead",
-     "The exercise at Kadena ran despite the prefecture's objection.", "plane"),
-    ("SPORT", "DEC 6", "15-year-old Watanabe wins big air",
-     "Hiromu Watanabe led a Japanese sweep at the snowboard World Cup.", "snow"),
-    ("SPORT", "DEC 6", "Abe disqualified in Tokyo final",
-     "Uta Abe lost the 52kg final to Uzbekistan's Keldiyorova again.", "ring"),
-    ("BUSINESS", "DEC 5", "Honda to name Shikama president",
-     "The 49-year-old takes over on 1 April as the EV plan is reworked.", "car"),
-    ("EUROPE", "DEC 5", "MI6: Russia will flood Europe with AI lies",
-     "Blaise Metreweli named France's presidential vote as a target.", "signal"),
+    ("UNITED STATES", "DEC 5", "Fort Hood killer executed by firing squad",
+     "Nidal Hasan died 16 years after shooting 13; the first US military execution since 1961.", "gavel"),
+    ("PAKISTAN", "DEC 5", "Attack shuts Barrick's Reko Diq mine",
+     "Three foreign workers and five Pakistanis were killed; about two dozen were taken hostage.", "mountain"),
+    ("UKRAINE", "DEC 6", "Kyiv says 117 drones downed overnight",
+     "Russia's overnight attack included jet-powered drones, the air force said.", "plane"),
+    ("UKRAINE", "DEC 6", "Zelensky condemns strike near a Christmas tree",
+     "A baby and a child were injured, he said, calling the attack vile.", "star"),
+    ("INDIA", "DEC 5", "Delhi denies Pakistan's 'proxy' charge",
+     "New Delhi rejected Balochistan's claim that an Indian proxy hit the mine.", "shield"),
+    ("AUSTRALIA", "DEC 6", "Bondi gathers a year after 15 died",
+     "Tens of thousands were expected; Albanese said Jews do not stand alone.", "candle"),
+    ("AUSTRALIA", "DEC 6", "Shark attack kills a young man on NSW coast",
+     "He died at Handkerchief Beach on the Mid North Coast.", "wave"),
+    ("AUSTRALIA", "DEC 6", "Niemann wins Australian Open in a play-off",
+     "The Chilean surrendered a one-stroke lead on the last hole, then won.", "ring"),
+    ("ECUADOR", "DEC 6", "El Nino rains bring floods and landslides",
+     "Heavy rain forced rescues as the weather pattern intensified.", "flood"),
+    ("CALIFORNIA", "DEC 6", "A major storm soaks Southern California",
+     "Forecasters flagged an extremely moist air mass and unusually low pressure.", "storm"),
+    ("INDIA", "DEC 6", "Tamil Nadu may gain 70 SC seats on delimitation",
+     "Four Scheduled Tribe seats would follow a 2011-census redraw.", "map"),
+    ("INDIA", "DEC 6", "Adityanath attacks rivals on Babri anniversary",
+     "The chief minister called Congress and the SP a structure of slavery.", "shield"),
+    ("CHINA", "DEC 6", "Coast guard expels Japanese fishing boat",
+     "Xinhua reported the expulsion from waters both sides claim.", "wave"),
+    ("JAPAN", "DEC 6", "US official says Tokyo should spend more on defence",
+     "The remark, citing South Korea, was carried by Kyodo.", "target"),
+    ("KOREA", "DEC 6", "Three-way foreign ministers' talks in Washington",
+     "Japan, the United States and South Korea will meet.", "flag"),
+    ("URUGUAY", "DEC 6", "Mercosur summit opens in Montevideo",
+     "Argentina takes the presidency as Lula and Milei quarrel over trade.", "convoy"),
+    ("KENYA", "DEC 6", "Nairobi invited to the Miami G20",
+     "The summit runs on 14 and 15 December.", "map"),
+    ("UNITED STATES", "DEC 3", "Democrats reach 260 House seats",
+     "CNN called it a historic majority for the party.", "gavel"),
+    ("MICHIGAN", "DEC 6", "El-Sayed signs a book deal",
+     "The Senate's first Muslim member will publish.", "book"),
+    ("GUATEMALA", "DEC 6", "US warns tourists of murder and extortion",
+     "The State Department kept the advisory level but sharpened its warnings.", "flag"),
+    ("MARKETS", "DEC 5", "Wall Street slides on AI nerves",
+     "The S&P fell 1.47% and the Nasdaq 2.37% as Nvidia and Oracle were sold.", "chart"),
+    ("MARKETS", "DEC 5", "Payrolls fall 6,000 and yields follow",
+     "Treasury yields dropped about ten basis points on the weak print.", "money"),
+    ("CRYPTO", "DEC 6", "Bitcoin fails to bounce, down 26% on the week",
+     "It traded between about $40,800 and $45,400, Coinglass data showed.", "atom"),
+    ("NVIDIA", "DEC 6", "Chipmaker misses its 10-Q deadline",
+     "The filing lapse landed as AI stocks were already under pressure.", "chip"),
+    ("SAUDI ARABIA", "DEC 6", "Houthi missile hits a Red Sea port",
+     "Saudi Arabia answered with airstrikes in Yemen.", "target"),
+    ("UAE", "DEC 6", "Tanker hit off the Fujairah terminal",
+     "The strike put the Gulf's Hormuz bypass routes in the line of fire.", "tanker"),
+    ("BRENT", "DEC 5", "Oil ends the week down about 4%",
+     "Brent settled at $91.63 and WTI at $83.15, with little war premium.", "chart"),
+    ("SPACE", "DEC 5", "SpaceX flies spy satellites for the NRO",
+     "A Falcon 9 carried the intelligence payload to orbit.", "plane"),
+    ("ABU DHABI", "DEC 6", "The F1 season ends at Yas Marina",
+     "The 2026 championship was decided at the final round.", "car"),
+    ("EUROPE", "DEC 6", "Rubio cautions against widening the war",
+     "Washington urged restraint as Poland pressed allies on shootdowns.", "signal"),
 ]
 
 # ---------------------------------------------------------------- in brief ---
 BRIEFS = [
+    ("ASIA", "China's coast guard said it expelled a Japanese fishing boat from disputed waters."),
+    ("EUROPE", "NATO ministers weighed Poland's call to destroy Russian missiles before they land."),
+    ("AFRICA", "The Contact Group asked Kinshasa and the FRN to open humanitarian corridors."),
+    ("HEALTH", "The Contact Group called Ebola a public health emergency of international concern."),
     ("ASIA", "A US admiral said China tested an orbital interceptor; Beijing denies weaponising space."),
     ("TECHNOLOGY", "OpenAI and Anthropic reported flaws in internet cryptography and backed a faster switch."),
     ("SPORT", "Iceland beat Portugal 3-1 to reach a first Women's World Cup, in Brazil in 2027."),
@@ -266,6 +290,29 @@ def icon(name):
           <path d="M14 18a11 11 0 0 0 0 12M30 18a11 11 0 0 1 0 12"/>
           <path d="M8 13a18 18 0 0 0 0 22M36 13a18 18 0 0 1 0 22"/>
           <path d="M4 40h36"/>""",
+        "book": """
+          <path d="M8 10h13v24H8z"/><path d="M21 10h13v24H21z"/>
+          <path d="M10 16h9M10 21h9M23 16h9M23 21h9"/>""",
+        "chip": """
+          <rect x="13" y="13" width="18" height="18" rx="2"/>
+          <rect x="19" y="19" width="6" height="6"/>
+          <path d="M17 8v5M25 8v5M17 31v5M25 31v5M8 17h5M8 25h5M31 17h5M31 25h5"/>""",
+        "wave": """
+          <path d="M4 16c4-5 8-5 12 0s8 5 12 0 8-5 12 0"/>
+          <path d="M4 25c4-5 8-5 12 0s8 5 12 0 8-5 12 0"/>
+          <path d="M4 34c4-5 8-5 12 0s8 5 12 0 8-5 12 0"/>""",
+        "storm": """
+          <path d="M12 24a7 7 0 0 1 1-14 9 9 0 0 1 17 3 6 6 0 0 1-1 11H12z"/>
+          <path d="M16 29l-3 7M24 29l-3 7M32 29l-3 7"/>""",
+        "map": """
+          <path d="M6 12l10-4 12 4 10-4v28l-10 4-12-4-10 4z"/>
+          <path d="M16 8v28M28 12v28"/>""",
+        "tanker": """
+          <path d="M6 26h30l-4 10H10z"/><path d="M16 26v-9h10v9"/><path d="M21 17V9"/>
+          <path d="M4 40c4-3 8-3 12 0s8 3 12 0 8-3 12 0"/>""",
+        "chart": """
+          <path d="M7 35V9M7 35h30"/><path d="M11 29l7-8 6 5 9-12"/>
+          <circle cx="18" cy="21" r="1.8"/><circle cx="33" cy="14" r="1.8"/>""",
     }
     return g.get(name, g["star"])
 
@@ -400,7 +447,7 @@ def lead_col(lead, width):
     deck_lines = wrap(lead["deck"], REG, 10.9, width, None)[:7]
     head_html = "".join(f"<div>{esc(x)}</div>" for x in head_lines)
     deck_html = "".join(f"<div>{esc(x)}</div>" for x in deck_lines)
-    art_h = int(round(width * 146 / 340))
+    art_h = int(round(width * 112 / 340))
     return f"""
       <div class="lead-col" style="width:{width}px">
         <div class="lead-art" style="height:{art_h}px">{lead_art(lead['art'])}</div>
@@ -417,8 +464,8 @@ CARD_W = (W - 2 * PAD - (NCOLS - 1) * GAP) // NCOLS
 
 
 def card_block(region, stamp, head, body, ic):
-    head_lines, hsz = fit(head, BOLD, 14.6, CARD_W, 2)
-    body_lines, bsz = fit(body, REG, 11.4, CARD_W, 3)
+    head_lines, hsz = fit(head, BOLD, 12.4, CARD_W, 2)
+    body_lines, bsz = fit(body, REG, 9.6, CARD_W, 2)
     head_html = "".join(f"<div>{esc(x)}</div>" for x in head_lines)
     body_html = "".join(f"<div>{esc(x)}</div>" for x in body_lines)
     return f"""
@@ -436,7 +483,7 @@ def card_block(region, stamp, head, body, ic):
 
 
 def brief_block(region, text):
-    lines = wrap(text, REG, 10.0, CARD_W, None)[:2]
+    lines = wrap(text, REG, 9.5, CARD_W, None)[:2]
     return (f'<div class="brief"><span class="brief-region">{esc(region)}</span> '
             + " ".join(esc(x) for x in lines) + "</div>")
 
@@ -450,7 +497,7 @@ body {{
   -webkit-font-smoothing: antialiased;
   padding: 12px 20px 0 20px; position: relative; overflow: hidden;
 }}
-.mast {{ height: 78px; }}
+.mast {{ height: 72px; }}
 .mast-top {{ display:flex; justify-content:space-between; align-items:flex-end; }}
 .kicker {{ font-size: 10px; letter-spacing: 3px; font-weight: 700; color: {ACCENT}; }}
 .kicker.right {{ color: {MUTED}; letter-spacing: 1.8px; }}
@@ -458,24 +505,24 @@ body {{
 .rule.thick {{ height: 3px; opacity: 1; margin: 4px 0 2px 0; }}
 .dateline {{ display:flex; align-items:baseline; gap: 10px; }}
 .date {{ font-family: "DejaVu Sans Condensed","DejaVu Sans",sans-serif; font-weight:700;
-  font-size: 46px; letter-spacing: -1.4px; line-height: 1; }}
+  font-size: 42px; letter-spacing: -1.4px; line-height: 1; }}
 .year {{ font-size: 22px; font-weight: 700; color: {ACCENT}; letter-spacing: 1px; }}
 .strap {{ font-size: 10px; color: {MUTED}; line-height: 1.25; flex: 1; margin-bottom: 4px; }}
 .leads {{
-  display:flex; gap: 12px; margin-top: 5px; padding-top: 8px;
-  border-top: 3px solid {ACCENT};
+  display:flex; gap: 12px; margin-top: 4px; padding-top: 6px;
+  border-top: 2.5px solid {ACCENT};
 }}
 .lead-col {{ flex: none; }}
 .lead-art {{ width: 100%; overflow: hidden; }}
 .lead-art svg {{ width: 100%; height: 100%; display: block; }}
-.lead-kicker {{ font-size: 8.6px; letter-spacing: 2px; font-weight: 700;
+.lead-kicker {{ font-size: 8.2px; letter-spacing: 1.7px; font-weight: 700;
   color: {ACCENT}; margin: 5px 0 2px 0; }}
 .lead-head {{ font-weight: 700; line-height: 1.1; letter-spacing: -.3px; }}
-.lead-deck {{ font-size: 10.9px; line-height: 1.27; color: {INK_SOFT}; margin-top: 4px;
+.lead-deck {{ font-size: 10.5px; line-height: 1.22; color: {INK_SOFT}; margin-top: 4px;
   text-align: justify; }}
 .grid {{
   display: grid; grid-template-columns: repeat({NCOLS}, {CARD_W}px);
-  column-gap: {GAP}px; row-gap: 8px; margin-top: 8px;
+  column-gap: {GAP}px; row-gap: 4px; margin-top: 6px;
 }}
 .card {{ border-top: 1.6px solid {RULE}; padding-top: 3px; }}
 .card-top {{ display:flex; align-items:center; gap:4px; margin-bottom: 1px; }}
@@ -486,9 +533,9 @@ body {{
 .card-body {{ line-height: 1.2; color: {INK_SOFT}; margin-top: 1px; }}
 .briefs {{
   display: grid; grid-template-columns: repeat({NCOLS}, {CARD_W}px); column-gap: {GAP}px;
-  row-gap: 4px; margin-top: 7px; padding-top: 4px; border-top: 2px solid {RULE};
+  row-gap: 2px; margin-top: 5px; padding-top: 3px; border-top: 2px solid {RULE};
 }}
-.brief {{ font-size: 10px; line-height: 1.24; color: {INK_SOFT}; }}
+.brief {{ font-size: 9.5px; line-height: 1.24; color: {INK_SOFT}; }}
 .brief-region {{ font-weight: 700; color: {ACCENT}; font-size: 7.4px; letter-spacing: .9px; }}
 .foot {{
   position:absolute; left:20px; right:20px; bottom:6px;
@@ -496,7 +543,7 @@ body {{
   display:flex; justify-content:space-between;
   font-size: 7.8px; color: {MUTED}; letter-spacing: .4px;
 }}
-.note {{ margin-top: 5px; padding-top: 3px; border-top: 1px solid {RULE};
+.note {{ margin-top: 3px; padding-top: 2px; border-top: 1px solid {RULE};
   font-size: 8.2px; line-height: 1.2; color: {MUTED}; font-style: italic; }}
 .dbg {{ position:absolute; left:-9999px; font-size:8px; }}
 """
