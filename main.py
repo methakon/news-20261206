@@ -49,6 +49,9 @@ def main():
         return 2
 
     os.makedirs(OUT_DIR, exist_ok=True)
+    if not os.access(OUT_DIR, os.W_OK):
+        print("OUT_DIR is not writable: %s" % OUT_DIR, file=sys.stderr)
+        return 3
     shutil.copyfile(SOURCE, TARGET)
 
     problems = []

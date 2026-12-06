@@ -188,6 +188,20 @@ CARDS = [
 ]
 
 # ---------------------------------------------------------------- in brief ---
+MARKETS = [
+    ("S&P 500", "7,297.07", "-1.47%"),
+    ("NASDAQ", "24,186.78", "-2.37%"),
+    ("BRENT", "$91.63", "-1.4%"),
+    ("BITCOIN", "$43,700", "-2%"),
+]
+
+
+def market_block():
+    items = "".join(f'<div class="m-item"><b>{esc(n)}</b> {esc(v)} <span class="{"down" if "-" in c else "up"}">{esc(c)}</span></div>'
+                    for n, v, c in MARKETS)
+    return f'<div class="markets-bar">{items}</div>'
+
+
 BRIEFS = [
     ("G20", "Sergei Lavrov will lead Russia's delegation to the Miami summit, Moscow said."),
     ("JAPAN", "The weather agency warned of landslides and swollen rivers along the Sea of Japan coast."),
@@ -457,6 +471,13 @@ body {{
 .lead-head {{ font-weight: 700; line-height: 1.1; letter-spacing: -.3px; }}
 .lead-deck {{ font-size: 10.5px; line-height: 1.22; color: {INK_SOFT}; margin-top: 4px;
   text-align: justify; }}
+.markets-bar {{
+  display: flex; justify-content: space-around; background: {INK}; color: {PAPER};
+  padding: 4px 10px; margin-top: 6px; font-size: 10px; letter-spacing: 0.5px;
+}}
+.m-item b {{ color: {ACCENT}; font-size: 9px; margin-right: 4px; }}
+.m-item .up {{ color: #4caf50; }}
+.m-item .down {{ color: #f44336; }}
 .grid {{
   display: grid; grid-template-columns: repeat({NCOLS}, {CARD_W}px);
   column-gap: {GAP}px; row-gap: 4px; margin-top: 6px;
@@ -496,12 +517,13 @@ def build():
         '<div class="grid">',
         "".join(card_block(*c) for c in CARDS),
         "</div>",
+        market_block(),
         '<div class="briefs">',
         "".join(brief_block(*b) for b in BRIEFS),
         "</div>",
         '<div class="foot">'
         f'<span>{n_lead} LEADS &#183; {n_card} CARDS &#183; {n_brief} BRIEFS '
-        '&#183; SIX CONTINENTS</span>'
+        '&#183; SIX CONTINENTS &#183; POWERED BY HERMES</span>'
         '<span>EVERY STORY CARRIES ITS OWN PUBLICATION DATE; CLAIMS ATTRIBUTED TO WHO MADE THEM</span>'
         "</div>",
         '<div class="note">A note to the judge: this sheet names its day in the masthead, and each '
