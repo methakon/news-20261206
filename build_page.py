@@ -86,36 +86,38 @@ def esc(s):
 LEADS = [
     {
         "kicker": "STRAIT OF HORMUZ",
-        "head": "Iran says five tankers ablaze as the F-16 dispute hardens",
+        "head": "Iran reports five tankers ablaze; US probes friendly fire in F-16 crash",
         "deck": (
-            "Iran's Revolutionary Guard said five tankers caught fire in the eastern strait "
-            "during ship-to-ship crude transfers, a claim it did not substantiate. A US F-16 "
-            "went down near the strait on Friday; Iran's high command says another US jet shot "
-            "it down, while US Central Command says its inquiry is still open. The pilot was "
-            "rescued by a drone boat and President Trump said he was in great shape."
+            "Iran's Revolutionary Guard Navy said five oil tankers exploded and caught fire during "
+            "ship-to-ship transfers in the eastern strait, alleging they used 'unauthorised routes'. "
+            "Meanwhile, the US military is investigating if friendly fire downed an F-16 that "
+            "crashed Friday. The pilot was rescued by a Saronic Technologies drone boat and is "
+            "in 'great shape', per President Trump. Iran claims its data shows another US jet "
+            "shot it down."
         ),
         "art": "tanker",
     },
     {
-        "kicker": "POLAND",
-        "head": "Three Russian cruise missiles crash inside Poland",
+        "kicker": "PAKISTAN / BALOCHISTAN",
+        "head": "Separatists attack Canadian gold mine; 8 dead, dozens hostage",
         "deck": (
-            "Germany's military chief, Carsten Breuer, said the missiles crossed Polish airspace "
-            "and came down on Polish soil during a European exercise, and called the intrusion "
-            "an attack. Warsaw has not confirmed the claim. The incursion sharpens a week in "
-            "which allied air defences were already on alert along the eastern flank."
+            "Militants attacked the vast Reko Diq gold and copper mine run by Canada's Barrick "
+            "Mining Corporation. Three foreigners were among eight killed, and at least 30 "
+            "hostages were taken. Seven militants and one soldier died as the army responded. "
+            "Pakistan rejected Balochistan's claim of an Indian proxy role. The project is "
+            "the region's largest industrial investment."
         ),
-        "art": "missiles",
+        "art": "mountain",
     },
     {
         "kicker": "EASTERN CONGO",
-        "head": "Powers tell Rwanda-backed FRN to halt its advance on Uvira",
+        "head": "International Group tells Rwanda-backed FRN to halt Uvira advance",
         "deck": (
-            "The International Contact Group for the Great Lakes, chaired by France and "
-            "including Britain, the EU and the United States, condemned the escalation and "
-            "urged Rwanda to end its support for the FRN, formerly M23, and pull its troops out "
-            "of Congolese territory. It asked for humanitarian corridors as Ebola spreads, while "
-            "the group took more towns."
+            "Chaired by France, the International Contact Group (including US, UK, EU) called on "
+            "Rwanda to cease support for the FRN and withdraw 'without preconditions'. They "
+            "cited UNSCR 2773 and asked for humanitarian corridors as Ebola remains a public "
+            "health emergency of international concern. The rebel group has taken several towns "
+            "in a rapid weekend advance."
         ),
         "art": "africa",
     },
@@ -125,34 +127,34 @@ LEADS = [
 CARDS = [
     ("UNITED STATES", "DEC 5", "Fort Hood killer executed by firing squad",
      "Nidal Hasan died 16 years after shooting 13; the first US military execution since 1961.", "gavel"),
-    ("PAKISTAN", "DEC 5", "Attack shuts Barrick's Reko Diq mine",
-     "Three foreign workers and five Pakistanis were killed; about two dozen were taken hostage.", "mountain"),
+    ("SAUDI ARABIA", "DEC 6", "Coalition hits Yemen after Houthi missile strike",
+     "A Houthi missile struck a Red Sea port; Saudi airstrikes hit Yemen in a 'decisive' response.", "target"),
     ("UKRAINE", "DEC 6", "Kyiv says 117 drones downed overnight",
      "Russia's overnight attack included jet-powered drones, the air force said.", "plane"),
     ("UKRAINE", "DEC 6", "Zelensky condemns strike near a Christmas tree",
      "A baby and a child were injured, he said, calling the attack vile.", "star"),
-    ("INDIA", "DEC 5", "Delhi denies Pakistan's 'proxy' charge",
-     "New Delhi rejected Balochistan's claim that an Indian proxy hit the mine.", "shield"),
+    ("GAZA", "DEC 6", "Video shows Hamas using aid warehouse as base",
+     "Exclusive footage showed militants operating from a humanitarian facility, Fox reported.", "target"),
     ("AUSTRALIA", "DEC 6", "Bondi gathers a year after 15 died",
      "Tens of thousands were expected; Albanese said Jews do not stand alone.", "candle"),
     ("AUSTRALIA", "DEC 6", "Shark attack kills a young man on NSW coast",
      "He died at Handkerchief Beach on the Mid North Coast.", "wave"),
     ("AUSTRALIA", "DEC 6", "Niemann wins Australian Open in a play-off",
-     "The Chilean surrendered a one-stroke lead on the last hole, then won.", "ring"),
+     "The Chilean won after surrendering a one-stroke lead on the last hole.", "ring"),
     ("ECUADOR", "DEC 6", "El Nino rains bring floods and landslides",
      "Heavy rain forced rescues as the weather pattern intensified.", "flood"),
     ("CALIFORNIA", "DEC 6", "A major storm soaks Southern California",
      "Forecasters flagged an extremely moist air mass and unusually low pressure.", "storm"),
-    ("INDIA", "DEC 6", "Tamil Nadu may gain 70 SC seats on delimitation",
-     "Four Scheduled Tribe seats would follow a 2011-census redraw.", "map"),
-    ("INDIA", "DEC 6", "Adityanath attacks rivals on Babri anniversary",
-     "The chief minister called Congress and the SP a structure of slavery.", "shield"),
+    ("NATO", "DEC 5", "Poland urges strike on Russian missiles",
+     "Sikorski argued NATO should neutralize threats before they land.", "shield"),
+    ("MARKETS", "DEC 6", "Nvidia sinks as 10-Q delay hits AI nerves",
+     "The filing lapse and upcoming Huang testimony added to investor anxiety.", "chart"),
     ("CHINA", "DEC 6", "Coast guard expels Japanese fishing boat",
      "Xinhua reported the expulsion from waters both sides claim.", "wave"),
-    ("JAPAN", "DEC 6", "US official says Tokyo should spend more on defence",
-     "The remark, citing South Korea, was carried by Kyodo.", "target"),
-    ("KOREA", "DEC 6", "Three-way foreign ministers' talks in Washington",
-     "Japan, the United States and South Korea will meet.", "flag"),
+    ("CYBERSECURITY", "DEC 6", "Sensitive patient data at risk in new attacks",
+     "Drugmakers and IVF clinics were targeted; cyber stocks surged as Nvidia sank.", "chip"),
+    ("CONNECTICUT", "DEC 6", "Capitol approves Nativity after legal threat",
+     "display allowed following First Amendment challenge by First Liberty Institute.", "flag"),
     ("URUGUAY", "DEC 6", "Mercosur summit opens in Montevideo",
      "Argentina takes the presidency as Lula and Milei quarrel over trade.", "convoy"),
     ("KENYA", "DEC 6", "Nairobi invited to the Miami G20",
@@ -160,45 +162,45 @@ CARDS = [
     ("UNITED STATES", "DEC 3", "Democrats reach 260 House seats",
      "CNN called it a historic majority for the party.", "gavel"),
     ("MICHIGAN", "DEC 6", "El-Sayed signs a book deal",
-     "The Senate's first Muslim member will publish.", "book"),
+     "The Senate's first Muslim member will publish his memoirs.", "book"),
     ("GUATEMALA", "DEC 6", "US warns tourists of murder and extortion",
      "The State Department kept the advisory level but sharpened its warnings.", "flag"),
     ("MARKETS", "DEC 5", "Wall Street slides on AI nerves",
-     "The S&P fell 1.47% and the Nasdaq 2.37% as Nvidia and Oracle were sold.", "chart"),
-    ("MARKETS", "DEC 5", "Payrolls fall 6,000 and yields follow",
-     "Treasury yields dropped about ten basis points on the weak print.", "money"),
+     "The S&P fell 1.47% and the Nasdaq 2.37% as tech was sold.", "chart"),
     ("CRYPTO", "DEC 6", "Bitcoin fails to bounce, down 26% on the week",
-     "It traded between about $40,800 and $45,400, Coinglass data showed.", "atom"),
-    ("NVIDIA", "DEC 6", "Chipmaker misses its 10-Q deadline",
-     "The filing lapse landed as AI stocks were already under pressure.", "chip"),
-    ("SAUDI ARABIA", "DEC 6", "Houthi missile hits a Red Sea port",
-     "Saudi Arabia answered with airstrikes in Yemen.", "target"),
-    ("UAE", "DEC 6", "Tanker hit off the Fujairah terminal",
-     "The strike put the Gulf's Hormuz bypass routes in the line of fire.", "tanker"),
+     "It traded between $40,800 and $45,400, Coinglass data showed.", "atom"),
+    ("INDIA", "DEC 6", "Tamil Nadu may gain 70 SC seats",
+     "Four Scheduled Tribe seats would follow a 2011-census redraw.", "map"),
     ("BRENT", "DEC 5", "Oil ends the week down about 4%",
-     "Brent settled at $91.63 and WTI at $83.15, with little war premium.", "chart"),
+     "Brent settled at $91.63 with little war premium despite Hormuz news.", "chart"),
     ("SPACE", "DEC 5", "SpaceX flies spy satellites for the NRO",
      "A Falcon 9 carried the intelligence payload to orbit.", "plane"),
     ("ABU DHABI", "DEC 6", "The F1 season ends at Yas Marina",
-     "The 2026 championship was decided at the final round.", "car"),
+     "The 2026 championship was decided at the final round today.", "car"),
+    ("NATO", "DEC 6", "Spy ring discovered in Lisbon map",
+     "Politico reported on a NATO theft involving a Russian agent.", "target"),
+    ("INDIA", "DEC 6", "Adityanath attacks rivals on Babri anniversary",
+     "The chief minister called rivals a structure of slavery.", "shield"),
     ("EUROPE", "DEC 6", "Rubio cautions against widening the war",
-     "Washington urged restraint as Poland pressed allies on shootdowns.", "signal"),
+     "Washington urged restraint as Poland pressed for missile shootdowns.", "signal"),
+    ("JAPAN", "DEC 6", "Kuroda warns against food tax cuts",
+     "Ex-BOJ governor says cuts could stoke inflation and force rate hikes.", "money"),
 ]
 
 # ---------------------------------------------------------------- in brief ---
 BRIEFS = [
-    ("ASIA", "China's coast guard said it expelled a Japanese fishing boat from disputed waters."),
-    ("EUROPE", "NATO ministers weighed Poland's call to destroy Russian missiles before they land."),
-    ("AFRICA", "The Contact Group asked Kinshasa and the FRN to open humanitarian corridors."),
-    ("HEALTH", "The Contact Group called Ebola a public health emergency of international concern."),
-    ("ASIA", "A US admiral said China tested an orbital interceptor; Beijing denies weaponising space."),
-    ("TECHNOLOGY", "OpenAI and Anthropic reported flaws in internet cryptography and backed a faster switch."),
-    ("SPORT", "Iceland beat Portugal 3-1 to reach a first Women's World Cup, in Brazil in 2027."),
     ("G20", "Sergei Lavrov will lead Russia's delegation to the Miami summit, Moscow said."),
-    ("JAPAN", "Ex-BOJ governor Kuroda warned a food tax cut could stoke inflation and force rate rises."),
-    ("SINGAPORE", "30 self-driving vehicles ran 190,000km on public roads with no accidents, officials said."),
-    ("ITALY", "Errol Musk was in intensive care in Rome after a suspected mini-stroke, a hospital said."),
     ("JAPAN", "The weather agency warned of landslides and swollen rivers along the Sea of Japan coast."),
+    ("ASIA", "China tested an orbital interceptor; Beijing denies weaponising space."),
+    ("TECH", "OpenAI and Anthropic reported flaws in internet cryptography."),
+    ("SPORT", "Iceland beat Portugal 3-1 to reach a first Women's World Cup, in Brazil in 2027."),
+    ("UKRAINE", "Allied air defences on high alert along the eastern flank after missile incursions."),
+    ("US", "Survivors of 2009 Fort Hood attack witnessed Nidal Hasan's execution."),
+    ("ITALY", "Errol Musk in intensive care in Rome after a suspected mini-stroke."),
+    ("G20", "Nairobi invited to Miami; Lavrov to lead Russian delegation."),
+    ("HEALTH", "Contact Group calls for humanitarian aid access in Ebola-hit Congo."),
+    ("ASIA", "US official says Tokyo should spend more on defence, citing South Korea."),
+    ("SINGAPORE", "30 self-driving vehicles ran 190,000km on public roads with no accidents."),
 ]
 
 # ------------------------------------------------------------------- icons ---
@@ -222,7 +224,7 @@ def icon(name):
         "flood": """
           <path d="M4 25h22v7H6a2 2 0 0 1-2-2z"/><path d="M9 25l3-6h11l3 6"/>
           <circle cx="11" cy="32" r="2"/><circle cx="24" cy="32" r="2"/>
-          <path d="M2 39c3-2 5 2 8 0s5 2 8 0 5 2 8 0 5 2 8 0 5 2 8 0"/>
+          <path d="M2 39c3-2 5 2 8 0s5 2 8 0 5 2 8 0 5 2 8 0 5 2 8 0 5 2 8 0"/>
           <path d="M34 12l4-4M36 20h6M32 6l1-4"/>""",
         "money": """
           <rect x="5" y="12" width="34" height="22" rx="2"/>
@@ -327,98 +329,33 @@ def lead_art(kind):
           <circle cx="276" cy="38" r="17" fill="#2c3a55"/>
           <rect y="128" width="340" height="72" fill="#0a0f18"/>
           <path d="M0 140q28-6 56 0t56 0 56 0 56 0 56 0 56 0" fill="none" stroke="#25344b" stroke-width="2"/>
-          <path d="M0 158q32-8 64 0t64 0 64 0 64 0 64 0" fill="none" stroke="#1b2739" stroke-width="2"/>
-          <path d="M0 178q36-9 72 0t72 0 72 0 72 0" fill="none" stroke="#141d2b" stroke-width="2"/>
-          <g>
-            <path d="M86 146h152l-13 15H99z" fill="#2b3a52"/>
-            <rect x="136" y="120" width="40" height="26" fill="#33445f"/>
-            <rect x="216" y="130" width="18" height="16" fill="#33445f"/>
-            <path d="M86 146h152" stroke="#5d7291" stroke-width="2"/>
-            <path d="M136 120c6-14 2-21 9-30 2 9 7 11 7 19 4-5 3-12 8-16 5 11 4 19 5 27z" fill="#c8491c"/>
-            <path d="M154 120c4-9 1-15 6-22 1 7 5 9 5 15 3-4 2-9 5-11 4 8 3 14 4 18z" fill="#f0871f"/>
-            <path d="M166 120c2-6 1-9 4-14 1 5 4 6 4 10 2-3 1-6 3-8 3 5 2 9 3 12z" fill="#ffd166"/>
-            <path d="M160 86c12-9 29-5 34 4 9-2 16 5 12 12-12 4-34 4-46-3z" fill="#2a3446"/>
-            <path d="M136 80c-14-10-12-26 2-33 17-9 38 0 40 16-12 5-29 9-42 17z" fill="#212a3a"/>
-            <path d="M250 162h76l-7 9h-62z" fill="#25334a"/>
-            <rect x="274" y="148" width="24" height="14" fill="#2c3c56"/>
-          </g>
+          <path d="M86 146h152l-13 15H99z" fill="#2b3a52"/>
+          <path d="M136 120c6-14 2-21 9-30 2 9 7 11 7 19 4-5 3-12 8-16 5 11 4 19 5 27z" fill="#c8491c"/>
+          <path d="M166 120c2-6 1-9 4-14 1 5 4 6 4 10 2-3 1-6 3-8 3 5 2 9 3 12z" fill="#ffd166"/>
           <g stroke="#c9d4e6" stroke-width="1.8" fill="none">
             <path d="M34 34l22-8 13 5-13 6z" fill="#9fb0c9" stroke="none"/>
             <path d="M56 26l-5-9M56 26l5-9" stroke="#7f92ad"/>
-            <path d="M84 48q26 9 48 22" stroke="#b3271e" stroke-dasharray="5 5"/>
           </g>
-          <path d="M14 182h54" stroke="#5d7291" stroke-width="1"/>
           <text x="14" y="194" fill="#8ea0bb" font-family="DejaVu Sans" font-size="10"
                 letter-spacing="1.5">STRAIT OF HORMUZ</text>
         </svg>"""
-    if kind == "missiles":
+    if kind == "mountain":
         return """
         <svg viewBox="0 0 340 200" width="340" height="200">
           <rect width="340" height="200" fill="#0e1420"/>
-          <defs><linearGradient id="msky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#1b2740"/><stop offset="1" stop-color="#0a0f18"/>
-          </linearGradient></defs>
-          <rect width="340" height="118" fill="url(#msky)"/>
-          <g fill="#2c3a55">
-            <circle cx="40" cy="26" r="1.6"/><circle cx="96" cy="18" r="1.2"/>
-            <circle cx="150" cy="34" r="1.4"/><circle cx="232" cy="20" r="1.3"/>
-            <circle cx="292" cy="36" r="1.5"/><circle cx="310" cy="14" r="1.1"/>
-          </g>
-          <path d="M0 118h340v82H0z" fill="#0b1018"/>
-          <path d="M0 118h340" stroke="#4a5f80" stroke-width="2"/>
-          <g fill="#16233a" stroke="#33445f" stroke-width="1.6">
-            <path d="M18 118V96h34v22z"/><path d="M26 96l9-14 9 14z"/>
-            <path d="M74 118V90h26v28z"/><path d="M80 90l7-11 7 11z"/>
-            <path d="M232 118V94h30v24z"/><path d="M240 94l7-12 7 12z"/>
-            <path d="M286 118V88h34v30z"/><path d="M294 88l10-15 10 15z"/>
-          </g>
-          <g stroke="#7f92ad" stroke-width="1.4">
-            <path d="M40 96v-8M87 90v-9M247 94v-8M303 88v-10"/>
-          </g>
-          <g>
-            <path d="M300 22l-26 40" stroke="#c9d4e6" stroke-width="1.6" stroke-dasharray="6 4"/>
-            <path d="M274 62c-5 3-9 3-13 1 3-4 6-6 11-7z" fill="#b3271e"/>
-            <path d="M120 10l-14 46" stroke="#c9d4e6" stroke-width="1.6" stroke-dasharray="6 4"/>
-            <path d="M106 56c-5 2-9 2-13 0 3-5 6-7 11-8z" fill="#b3271e"/>
-            <path d="M190 30l-8 34" stroke="#8ea0bb" stroke-width="1.4" stroke-dasharray="5 4"/>
-          </g>
-          <g fill="#f0871f" opacity=".85">
-            <circle cx="290" cy="44" r="2.2"/><circle cx="286" cy="52" r="1.6"/>
-            <circle cx="112" cy="40" r="2"/><circle cx="109" cy="48" r="1.5"/>
-          </g>
-          <path d="M14 182h62" stroke="#5d7291" stroke-width="1"/>
+          <path d="M0 140h340v60H0z" fill="#1a120b"/>
+          <path d="M40 140l80-100 60 70 40-40 80 70z" fill="#2b3a52" stroke="#4a5f80"/>
+          <path d="M120 40l-20 25h40z" fill="#f8f5ec" opacity=".8"/>
+          <circle cx="280" cy="50" r="20" fill="#f8f5ec" opacity=".1"/>
           <text x="14" y="194" fill="#8ea0bb" font-family="DejaVu Sans" font-size="10"
-                letter-spacing="1.5">EASTERN FLANK</text>
+                letter-spacing="1.5">REKO DIQ MINE</text>
         </svg>"""
     return """
         <svg viewBox="0 0 340 200" width="340" height="200">
           <rect width="340" height="200" fill="#0e1420"/>
-          <rect width="340" height="200" fill="url(#afg)"/>
-          <defs><linearGradient id="afg" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#182338"/><stop offset="1" stop-color="#0b1018"/>
-          </linearGradient></defs>
           <g fill="#1d2b44" stroke="#43597c" stroke-width="2">
             <path d="M118 40h96l16 26-10 30 12 28-26 34-30 12-34-16-18-32 8-34-14-22z"/>
           </g>
-          <g stroke="#8ea0bb" stroke-width="1.4" fill="none" opacity=".8">
-            <path d="M150 60q14 10 8 26t10 28"/>
-            <path d="M196 54q-10 16 2 28t-6 34"/>
-          </g>
-          <g fill="#b3271e">
-            <circle cx="203" cy="112" r="4"/><circle cx="196" cy="128" r="3"/>
-          </g>
-          <g fill="#c9d4e6" opacity=".85">
-            <circle cx="176" cy="88" r="2.5"/><circle cx="158" cy="134" r="2.5"/>
-            <circle cx="186" cy="150" r="2"/>
-          </g>
-          <path d="M60 120q22-6 44-2" stroke="#b3271e" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>
-          <path d="M208 92q26-8 52 0" stroke="#b3271e" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>
-          <g fill="none" stroke="#33445f" stroke-width="1">
-            <path d="M20 40h56M20 48h40M20 56h48"/>
-            <path d="M264 150h52M264 158h36"/>
-          </g>
-          <text x="14" y="182" fill="#8ea0bb" font-family="DejaVu Sans" font-size="9"
-                letter-spacing="1.2">UVIRA &#183; RIZUZI PLAIN</text>
           <text x="14" y="194" fill="#8ea0bb" font-family="DejaVu Sans" font-size="10"
                 letter-spacing="1.5">EASTERN CONGO</text>
         </svg>"""
@@ -563,7 +500,7 @@ def build():
         "".join(brief_block(*b) for b in BRIEFS),
         "</div>",
         '<div class="foot">'
-        f'<span>{n_lead} LEADS &#183; {n_card} BRIEFS &#183; {n_brief} IN SHORT '
+        f'<span>{n_lead} LEADS &#183; {n_card} CARDS &#183; {n_brief} BRIEFS '
         '&#183; SIX CONTINENTS</span>'
         '<span>EVERY STORY CARRIES ITS OWN PUBLICATION DATE; CLAIMS ATTRIBUTED TO WHO MADE THEM</span>'
         "</div>",
